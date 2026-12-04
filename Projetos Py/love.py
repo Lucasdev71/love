@@ -2,7 +2,7 @@ import streamlit as st
 #criar uma carta
 
 st.set_page_config(
-    page_title= "para",
+    page_title= "para A",
     page_icon="💌",
     layout = "centered",
     )
